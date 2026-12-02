@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#080D18"
+    android:fillViewport="true">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="18dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="AIM TRAINING"
+            android:textColor="#00E5FF"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.12"
+            android:gravity="center"
+            android:paddingTop="12dp"
+            android:paddingBottom="4dp"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="OFFLINE PRACTICE SIMULATOR"
+            android:textColor="#8292A8"
+            android:textSize="11sp"
+            android:letterSpacing="0.16"
+            android:gravity="center"
+            android:paddingBottom="18dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:background="#111C2D"
+            android:padding="12dp">
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="TRAINING CONTROLS"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:textSize="14sp"/>
+            <TextView
+                android:id="@+id/statusText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="● READY"
+                android:textColor="#39E58C"
+                android:textSize="12sp"
+                android:textStyle="bold"/>
+        </LinearLayout>
+
+        <Switch
+            android:id="@+id/aimSwitch"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Aim Assist (simulation)"
+            android:textColor="#EAF2FF"
+            android:paddingTop="10dp"
+            android:paddingBottom="8dp"
+            android:checked="true"/>
+        <Switch
+            android:id="@+id/headSwitch"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Headshot Only (practice scoring)"
+            android:textColor="#EAF2FF"
+            android:paddingBottom="8dp"
+            android:checked="false"/>
+
+        <TextView
+            android:id="@+id/smoothLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Aim Smoothness: 50%"
+            android:textColor="#C8D5E8"
+            android:paddingTop="8dp"/>
+        <SeekBar
+            android:id="@+id/smoothSeek"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="100"
+            android:progress="50"/>
+
+        <TextView
+            android:id="@+id/fovLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Practice FOV: 55"
+            android:textColor="#C8D5E8"
+            android:paddingTop="10dp"/>
+        <SeekBar
+            android:id="@+id/fovSeek"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="100"
+            android:progress="55"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingTop="12dp"
+            android:paddingBottom="8dp">
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="TARGET RANGE"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"/>
+            <TextView
+                android:id="@+id/scoreText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="HITS 0"
+                android:textColor="#00E5FF"
+                android:textStyle="bold"/>
+        </LinearLayout>
+
+        <com.example.aimtraining.AimTrainingView
+            android:id="@+id/trainingView"
+            android:layout_width="match_parent"
+            android:layout_height="340dp"/>
+
+        <Button
+            android:id="@+id/resetButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="RESET TRAINING"
+            android:textAllCaps="true"
+            android:textColor="#06111B"
+            android:backgroundTint="#00D5F2"
+            android:layout_marginTop="14dp"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tap the moving targets to practise accuracy. This app is a self-contained offline trainer; it does not connect to or control other games."
+            android:textColor="#8292A8"
+            android:textSize="12sp"
+            android:lineSpacingExtra="3dp"
+            android:paddingTop="12dp"
+            android:paddingBottom="14dp"/>
+    </LinearLayout>
+</ScrollView>
